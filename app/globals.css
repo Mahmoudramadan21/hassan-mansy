@@ -1,0 +1,20 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-ivory text-navy font-sans text-[16px] leading-relaxed antialiased; }
+  h1,h2,h3 { @apply font-serif font-normal tracking-tight; }
+  [dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3 { @apply tracking-normal leading-snug; }
+  :focus-visible { @apply outline outline-2 outline-offset-4 outline-brass; }
+  ::selection { @apply bg-brass/30; }
+}
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-[1200px] px-5 md:px-10; }
+  .eyebrow { @apply text-[12px] uppercase tracking-eyebrow text-brass-deep font-medium; }
+  .rule { @apply h-px w-full bg-navy/15; }
+  .btn { @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[15px] font-medium transition-colors duration-200; }
+  .btn-primary { @apply bg-navy text-ivory hover:bg-brass-deep; }
+  .btn-ghost { @apply border border-navy/30 text-navy hover:border-navy hover:bg-navy hover:text-ivory; }
+  .btn-ghost-light { @apply border border-ivory/40 text-ivory hover:border-ivory hover:bg-ivory hover:text-navy; }
+  .btn-light { @apply bg-ivory text-navy hover:bg-brass hover:text-ivory; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

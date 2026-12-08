@@ -1,0 +1,26 @@
+export const ct = {
+  en: {
+    eyebrow: "Contact & Booking", title: "Request an appointment", lead: "Send your request by WhatsApp. You will receive a reply to confirm a time that suits you.",
+    name: "Full name", phone: "Phone number", service: "Service of interest", any: "Not sure yet", date: "Preferred date (optional)", time: "Preferred time", times: ["No preference", "Morning", "Afternoon", "Evening"], message: "Message (optional)",
+    consent: "I agree to share these details with Dr. Hassan by WhatsApp so an appointment can be arranged.", submit: "Send via WhatsApp",
+    notRequest: "This is a request, not a confirmed appointment. A time is confirmed only after you receive a reply.",
+    eName: "Please enter your name.", ePhone: "Please enter a valid phone number.", eConsent: "Please confirm to continue.",
+    pendTitle: "WhatsApp is not connected yet", pendText: "The clinic's WhatsApp number is awaiting confirmation, so your request has not been sent. Copy the message below and send it once the number is available, or call directly.",
+    copy: "Copy message", copied: "Copied", opened: "WhatsApp opened with your request. Press send there to complete it.",
+    direct: "Direct contact", location: "Location", locNote: "The clinic address will be published once verified.", hours: "Working hours", social: "Social",
+    greet: "Hello Dr. Hassan, I would like to request an appointment.", lName: "Name", lPhone: "Phone", lService: "Service", lDate: "Preferred date", lTime: "Preferred time", lMsg: "Message",
+    pAddress: "Address pending confirmation", pHours: "Hours pending confirmation", pSocial: "Link pending",
+  },
+  ar: {
+    eyebrow: "التواصل والحجز", title: "اطلب موعدًا", lead: "أرسل طلبك عبر واتساب، وسيصلك رد لتأكيد وقت يناسبك.",
+    name: "الاسم الكامل", phone: "رقم الهاتف", service: "الخدمة المطلوبة", any: "لست متأكدًا بعد", date: "التاريخ المفضل (اختياري)", time: "الوقت المفضل", times: ["لا تفضيل", "صباحًا", "ظهرًا", "مساءً"], message: "رسالة (اختياري)",
+    consent: "أوافق على مشاركة هذه البيانات مع د. حسن عبر واتساب لترتيب موعد.", submit: "أرسل عبر واتساب",
+    notRequest: "هذا طلب وليس موعدًا مؤكدًا. لا يُعتمد الموعد إلا بعد وصول الرد إليك.",
+    eName: "يرجى إدخال الاسم.", ePhone: "يرجى إدخال رقم هاتف صحيح.", eConsent: "يرجى التأكيد للمتابعة.",
+    pendTitle: "واتساب غير متصل بعد", pendText: "رقم واتساب الخاص بالعيادة بانتظار التأكيد، لذلك لم يُرسَل طلبك. انسخ الرسالة أدناه وأرسلها عند توفر الرقم، أو اتصل مباشرة.",
+    copy: "انسخ الرسالة", copied: "تم النسخ", opened: "فُتح واتساب بطلبك. اضغط إرسال هناك لإتمامه.",
+    direct: "تواصل مباشر", location: "الموقع", locNote: "سيُنشر عنوان العيادة بعد التحقق منه.", hours: "ساعات العمل", social: "التواصل الاجتماعي",
+    greet: "مرحبًا د. حسن، أود طلب موعد.", lName: "الاسم", lPhone: "الهاتف", lService: "الخدمة", lDate: "التاريخ المفضل", lTime: "الوقت المفضل", lMsg: "الرسالة",
+    pAddress: "العنوان بانتظار التأكيد", pHours: "الساعات بانتظار التأكيد", pSocial: "الرابط قيد التأكيد",
+  },
+} as const;
